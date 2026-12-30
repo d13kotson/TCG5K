@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">TCG5K</string>
+    <string name="title_activity_buy_pack">BuyPack</string>
+    <string name="title_activity_open_pack">OpenPack</string>
+    <string name="title_activity_check_dex">CheckDex</string>
+    <string name="title_activity_view_set">ViewSet</string>
+</resources>
